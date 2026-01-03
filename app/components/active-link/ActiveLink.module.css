@@ -1,0 +1,8 @@
+
+.link {
+    @apply hover:underline hover:text-blue-400 mr-3 transition-all;
+}
+
+.activeLink {
+    @apply text-blue-500;
+}

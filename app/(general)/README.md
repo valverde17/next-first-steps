@@ -1,0 +1,1 @@
+// el parantesis es para que no me tome la el general dentro de la ruta, ejemplo http://localhost:3000/general/about. en lugar de eso seria http://localhost:3000/about
